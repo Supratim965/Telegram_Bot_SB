@@ -1,0 +1,2 @@
+"""VRIO Telegram bot package."""
+
